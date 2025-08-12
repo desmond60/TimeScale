@@ -1,0 +1,6 @@
+@TimescaleApp_HostAddress = http://localhost:5013
+
+GET {{TimescaleApp_HostAddress}}/
+Accept: application/json
+
+###
